@@ -74,6 +74,7 @@ In a highly competitive short-term rental market like New York City, both invest
 **Zayaan Scher G**
 
 📩 Email: zayaanscherg06@gmail.com
+
 🔗 [Linkedin] (https://www.linkedin.com/in/zayaan-scherg?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BfICHDup9QtGjSViX6hl8iA%3D%3D)
 
 
