@@ -1,2 +1,59 @@
-# aribnb-nyc-market-analysis-with-python
-This project presents a comprehensive Exploratory Data Analysis (EDA) on an Airbnb dataset containing over 100,000 listings from New York City. The primary objective was to examine how different features including location, room type, availability, construction year, and more influence pricing, popularity, and overall listing performance
+# Aribnb NYC Market Analysis
+
+_Market analysis of 100K+ NYC Airbnb listings using Python to uncover pricing drivers, profitable areas, and investment insights._
+
+
+overview
+Business problem
+Dataset
+Tools USed
+EDA
+Research Question & Findings
+Author & Contact
+
+---
+
+## 📌 Table of Content
+- <a href="#overview">Overview</a>
+- <a href="#problem">Business Problem</a>
+- <a href="#data">Dataset</a>
+- <a href="#tools">Tools Used</a>
+- <a href="#eda">Expoloratory Data Analysis</a>
+- <a href="insight">Key Findings</a>
+- <a href="author">Author & Contact</a>
+
+- <a href="#overview">Overview</a>
+- <a href="#problem">Business Problem</a>
+- <a href="goal">Goal</a>
+- <a href="#tools">Tools Used</a>
+- <a href="#eda">Expoloratory Data Analysis</a>
+- <a href="insight">Key Findings</a>
+- <a href="author">Author & Contact</a>
+
+---
+<h2><a class="anchor" id="overview"></a>Overview</h2>
+
+This project analyzes over 100,000 Airbnb listings from New York City using Python.It explores pricing patterns, neighborhood trends, and availability insights.
+The analysis highlights the most expensive areas, profitable streets for investors, and key factors influencing property prices.
+
+---
+<h2><a id="Problem" class="anchor"></a>Business Problem</h2>
+
+In a highly competitive short-term rental market like New York City, both investors and tenants struggle to identify fair pricing and profitable opportunities. Investors face challenges in choosing the most lucrative neighborhoods, while tenants risk overpaying without visibility into pricing trends. This project leverages Airbnb’s NYC dataset to provide actionable intelligence on pricing drivers, high-demand areas, and investment potential.
+
+---
+<h2><a href="" class = "anchor" id="goal"></a>Goal</h2>
+
+-   Clean and preprocess real-world Airbnb data for analysis.
+-   Identify key factors driving price & popularity.
+-   Visualize insights through interactive plots using Plotly.
+-   Summarize findings for potential business strategies or predictive modeling.
+
+<h2><a href="" class="anchor" id="tools"></a>Tools & Technolgies Used</h2>
+
+- Python
+- Pandas
+- Numpy
+- Plotly
+
+<h2><a href="" class="anchor" id="eda"></a>Expoloratory Data Analysis</h2>
