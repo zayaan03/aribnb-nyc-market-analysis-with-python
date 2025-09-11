@@ -2,26 +2,9 @@
 
 _Market analysis of 100K+ NYC Airbnb listings using Python to uncover pricing drivers, profitable areas, and investment insights._
 
-
-overview
-Business problem
-Dataset
-Tools USed
-EDA
-Research Question & Findings
-Author & Contact
-
 ---
 
 ## 📌 Table of Content
-- <a href="#overview">Overview</a>
-- <a href="#problem">Business Problem</a>
-- <a href="#data">Dataset</a>
-- <a href="#tools">Tools Used</a>
-- <a href="#eda">Expoloratory Data Analysis</a>
-- <a href="insight">Key Findings</a>
-- <a href="author">Author & Contact</a>
-
 - <a href="#overview">Overview</a>
 - <a href="#problem">Business Problem</a>
 - <a href="goal">Goal</a>
@@ -49,6 +32,7 @@ In a highly competitive short-term rental market like New York City, both invest
 -   Visualize insights through interactive plots using Plotly.
 -   Summarize findings for potential business strategies or predictive modeling.
 
+---
 <h2><a href="" class="anchor" id="tools"></a>Tools & Technolgies Used</h2>
 
 - Python
@@ -56,4 +40,40 @@ In a highly competitive short-term rental market like New York City, both invest
 - Numpy
 - Plotly
 
+---
 <h2><a href="" class="anchor" id="eda"></a>Expoloratory Data Analysis</h2>
+
+- Average price by room type
+- Average price by neighborhood
+- Top Listings by reviews
+- Price category by neighborhood
+- Neighbourhood by prices
+- Avg price by construction year
+- Avg price by Cancellation policy
+- Top host with most listings
+- availability vs Price
+
+---
+<h2><a href="" class="anchor" id="insight"></a>Key Findings & Insights </h2>
+
+🧱 Listings from 2008 had the highest average prices, indicating price trends don’t always favor newer constructions.
+
+📍 Chelsea, Staten Island, and New Dorp are among the most expensive neighborhoods, with average nightly rates exceeding $1,000.
+
+🛏️ Hotel rooms command the highest average price — even more than entire homes/apartments.
+
+📌 Bedford-Stuyvesant and Williamsburg are the most densely listed neighborhoods, showcasing high listing volumes and demand.
+
+🗺️ Listing prices were categorized (Cheap → Luxurious) and visually mapped to reveal spatial pricing patterns.
+
+📆 There is no clear correlation between year-round availability and pricing — short-term, high-value stays may be more effective.
+
+---
+<h2><a href="" class="anchor" id="author"></a>Author & Contact</h2>
+
+**Zayaan Scher G**
+
+📩 Email: zayaanscherg06@gmail.com
+🔗 [Linkedin] (https://www.linkedin.com/in/zayaan-scherg?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BfICHDup9QtGjSViX6hl8iA%3D%3D)
+
+
