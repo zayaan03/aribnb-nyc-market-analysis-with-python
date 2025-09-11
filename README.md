@@ -7,11 +7,11 @@ _Market analysis of 100K+ NYC Airbnb listings using Python to uncover pricing dr
 ## 📌 Table of Content
 - <a href="#overview">Overview</a>
 - <a href="#problem">Business Problem</a>
-- <a href="goal">Goal</a>
+- <a href="#goal">Goal</a>
 - <a href="#tools">Tools Used</a>
 - <a href="#eda">Expoloratory Data Analysis</a>
-- <a href="insight">Key Findings</a>
-- <a href="author">Author & Contact</a>
+- <a href="#insight">Key Findings</a>
+- <a href="#author">Author & Contact</a>
 
 ---
 <h2><a class="anchor" id="overview"></a>Overview</h2>
@@ -20,7 +20,7 @@ This project analyzes over 100,000 Airbnb listings from New York City using Pyth
 The analysis highlights the most expensive areas, profitable streets for investors, and key factors influencing property prices.
 
 ---
-<h2><a id="Problem" class="anchor"></a>Business Problem</h2>
+<h2><a id="problem" class="anchor"></a>Business Problem</h2>
 
 In a highly competitive short-term rental market like New York City, both investors and tenants struggle to identify fair pricing and profitable opportunities. Investors face challenges in choosing the most lucrative neighborhoods, while tenants risk overpaying without visibility into pricing trends. This project leverages Airbnb’s NYC dataset to provide actionable intelligence on pricing drivers, high-demand areas, and investment potential.
 
@@ -75,6 +75,6 @@ In a highly competitive short-term rental market like New York City, both invest
 
 📩 Email: zayaanscherg06@gmail.com
 
-🔗 [Linkedin] (https://www.linkedin.com/in/zayaan-scherg?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BfICHDup9QtGjSViX6hl8iA%3D%3D)
+🔗 Linkedin: linkedin.com/zayaan-scherg
 
 
