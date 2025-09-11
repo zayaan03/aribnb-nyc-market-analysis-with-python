@@ -1,4 +1,4 @@
-# Aribnb NYC Market Analysis
+# Airbnb NYC Market Analysis
 
 _Market analysis of 100K+ NYC Airbnb listings using Python to uncover pricing drivers, profitable areas, and investment insights._
 
@@ -9,7 +9,7 @@ _Market analysis of 100K+ NYC Airbnb listings using Python to uncover pricing dr
 - <a href="#problem">Business Problem</a>
 - <a href="#goal">Goal</a>
 - <a href="#tools">Tools Used</a>
-- <a href="#eda">Expoloratory Data Analysis</a>
+- <a href="#eda">Exploratory Data Analysis</a>
 - <a href="#insight">Key Findings</a>
 - <a href="#author">Author & Contact</a>
 
@@ -33,7 +33,7 @@ In a highly competitive short-term rental market like New York City, both invest
 -   Summarize findings for potential business strategies or predictive modeling.
 
 ---
-<h2><a href="" class="anchor" id="tools"></a>Tools & Technolgies Used</h2>
+<h2><a href="" class="anchor" id="tools"></a>Tools & Technologies Used</h2>
 
 - Python
 - Pandas
@@ -75,6 +75,6 @@ In a highly competitive short-term rental market like New York City, both invest
 
 📩 Email: zayaanscherg06@gmail.com
 
-🔗 Linkedin: linkedin.com/zayaan-scherg
+🔗 Linkedin: https://www.linkedin.com/in/zayaan-scherg/
 
 
